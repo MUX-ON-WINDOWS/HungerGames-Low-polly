@@ -1,0 +1,23 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="../Shared/ArenaCommon.uss" />
+    <Style src="InGame.uss" />
+    <ui:VisualElement name="root" class="root" picking-mode="Ignore">
+        <ui:VisualElement class="hud-top" picking-mode="Ignore">
+            <ui:VisualElement class="hud-pill" picking-mode="Ignore">
+                <ui:Label name="hud-mode" text="FREE FOR ALL" class="hud-mode" picking-mode="Ignore" />
+                <ui:Label name="hud-time" text="00:00" class="hud-time" picking-mode="Ignore" />
+            </ui:VisualElement>
+            <ui:Label name="hud-seed" text="" class="hud-seed" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:VisualElement class="crosshair" picking-mode="Ignore" />
+
+        <ui:VisualElement name="match-menu" class="overlay hidden">
+            <ui:VisualElement class="modal">
+                <ui:Label text="MATCH MENU" class="modal-title" />
+                <ui:Label text="The match keeps running while this menu is open." class="note" />
+                <ui:Button name="resume-button" text="Resume" class="button primary" />
+                <ui:Button name="leave-button" text="Leave match" class="button" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

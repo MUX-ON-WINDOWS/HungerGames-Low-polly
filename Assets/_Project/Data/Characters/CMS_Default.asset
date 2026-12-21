@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae647120e86270646bb40fb5abf11ae0, type: 3}
+  m_Name: CMS_Default
+  m_EditorClassIdentifier: Arena.Gameplay::Arena.Gameplay.Characters.CharacterMotorSettings
+  WalkSpeed: 4
+  SprintSpeed: 7
+  CrouchSpeed: 2
+  GroundAcceleration: 12
+  AirControl: 0.3
+  TurnSharpness: 12
+  JumpHeight: 1.2
+  Gravity: -22
+  GroundedGravity: -3
+  TerminalVelocity: -50
+  CoyoteTime: 0.12
+  JumpBufferTime: 0.15
+  StandingHeight: 1.8
+  CrouchHeight: 1.1
+  Radius: 0.35
+  CrouchTransitionSpeed: 6
+  SprintStaminaPerSecond: 18
+  JumpStaminaCost: 10

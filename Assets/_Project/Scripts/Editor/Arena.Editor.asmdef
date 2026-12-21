@@ -1,0 +1,25 @@
+{
+    "name": "Arena.Editor",
+    "rootNamespace": "Arena.EditorTools",
+    "references": [
+        "Arena.Core",
+        "Arena.Gameplay",
+        "Arena.Services",
+        "Arena.UI",
+        "Unity.InputSystem",
+        "UnityEngine.UI",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

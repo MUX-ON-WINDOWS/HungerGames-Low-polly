@@ -1,0 +1,17 @@
+{
+    "name": "Arena.Services",
+    "rootNamespace": "Arena.Services",
+    "references": [
+        "Arena.Core",
+        "Arena.Gameplay"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

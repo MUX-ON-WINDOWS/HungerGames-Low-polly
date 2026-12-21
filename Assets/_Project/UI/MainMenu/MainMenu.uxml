@@ -1,0 +1,60 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="../Shared/ArenaCommon.uss" />
+    <Style src="MainMenu.uss" />
+    <ui:VisualElement name="root" class="root">
+        <ui:VisualElement class="top-bar">
+            <ui:Label text="ARENA" class="logo" />
+            <ui:Label name="player-name-label" text="Player" class="top-name" />
+            <ui:VisualElement class="spacer" />
+            <ui:Label name="offline-badge" text="OFFLINE MODE" class="badge" />
+            <ui:Button name="quit-button" text="Quit" class="button" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="content">
+            <ui:VisualElement name="customize-panel" class="panel side-panel">
+                <ui:Label text="CHARACTER" class="panel-title" />
+                <ui:Label text="Player name" class="field-label" />
+                <ui:VisualElement class="row">
+                    <ui:TextField name="name-field" class="text-field grow" />
+                    <ui:Button name="name-save-button" text="Save" class="button" />
+                </ui:VisualElement>
+                <ui:Label name="name-error" class="error" />
+                <ui:ScrollView name="options-scroll" class="options-scroll">
+                    <ui:VisualElement name="options-container" />
+                </ui:ScrollView>
+                <ui:Button name="randomize-button" text="Randomize look" class="button secondary" />
+            </ui:VisualElement>
+
+            <ui:VisualElement name="preview-area" class="preview-area">
+                <ui:Label text="Drag to rotate your character" class="hint" />
+                <ui:VisualElement class="play-box">
+                    <ui:Label text="GAME MODE" class="panel-title" />
+                    <ui:VisualElement class="mode-row">
+                        <ui:Button name="mode-ffa" text="Free For All" class="chip selected mode-button" />
+                    </ui:VisualElement>
+                    <ui:Label text="More modes coming later" class="mode-soon" />
+                    <ui:Button name="find-match-button" text="FIND MATCH" class="button primary big" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement name="friends-panel" class="panel side-panel">
+                <ui:Label text="FRIENDS" class="panel-title" />
+                <ui:VisualElement class="row">
+                    <ui:TextField name="friend-name-field" class="text-field grow" />
+                    <ui:Button name="add-friend-button" text="Add" class="button" />
+                </ui:VisualElement>
+                <ui:Label name="friend-error" class="error" />
+                <ui:ScrollView name="friends-scroll" class="friends-scroll" />
+                <ui:Label name="friends-note" class="note" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="matchmaking-overlay" class="overlay hidden">
+            <ui:VisualElement class="modal">
+                <ui:Label name="overlay-title" text="FINDING MATCH" class="modal-title" />
+                <ui:Label name="overlay-status" text="" class="status" />
+                <ui:Button name="cancel-search-button" text="Cancel" class="button" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,201 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4b450d7fbc6ecc4d985603c6613eb07, type: 3}
+  m_Name: WGP_Arena
+  m_EditorClassIdentifier: Arena.Gameplay::Arena.Gameplay.World.WorldGenerationProfile
+  PlayableRadius: 100
+  StartAreaRadius: 16
+  PointsOfInterest:
+  - Name: Village
+    CenterPrefabs:
+    - {fileID: 1312024063392737237, guid: 011692915dd05314aad39b3681e20bbf, type: 3}
+    Prefabs:
+    - {fileID: 3933155442335926751, guid: a1c2b91306b17eb40bbd30857c80f9bf, type: 3}
+    - {fileID: 3933155442335926751, guid: a1c2b91306b17eb40bbd30857c80f9bf, type: 3}
+    - {fileID: 2670424125987328552, guid: 760747b70b4259146ac286ad0b556539, type: 3}
+    - {fileID: 7772049857239359080, guid: bf66fb784afbd62428fd24d75195631b, type: 3}
+    - {fileID: 3791015201732462553, guid: d0aa61b0c493d2e47b902ca2e6ffb4bf, type: 3}
+    SiteCount: {x: 1, y: 2}
+    StructuresPerSite: {x: 3, y: 5}
+    SiteRadius: 15
+    StructureFootprint: 4.8
+    MinDistanceFromCenter: 38
+    MaxDistanceFromCenter: 85
+    MinDistanceBetweenSites: 40
+    MaxSlope: 14
+    SinkDepth: 0.3
+    FaceSiteCenter: 1
+  - Name: Ruins
+    CenterPrefabs:
+    - {fileID: 1520050907679698300, guid: 7e5c7e8a4f98d2c4b8b092d925386273, type: 3}
+    Prefabs:
+    - {fileID: 4676750143642079980, guid: c734067da7ced9e4aa88c071cfef22fe, type: 3}
+    - {fileID: 2921762995822051531, guid: dcfa08f2c96adc449b82f9508820375f, type: 3}
+    - {fileID: 3274049476268077423, guid: b341df00432c7a546834443593be943d, type: 3}
+    - {fileID: 7362332490006933980, guid: 069f76e44c5766d408cdbdd2697fce8d, type: 3}
+    - {fileID: 3234884785497431392, guid: 78d14b1079b48d74eb0a31a8b0d3a000, type: 3}
+    SiteCount: {x: 1, y: 2}
+    StructuresPerSite: {x: 4, y: 7}
+    SiteRadius: 12
+    StructureFootprint: 2.6
+    MinDistanceFromCenter: 30
+    MaxDistanceFromCenter: 90
+    MinDistanceBetweenSites: 30
+    MaxSlope: 22
+    SinkDepth: 0.2
+    FaceSiteCenter: 1
+  - Name: Watchtowers
+    CenterPrefabs: []
+    Prefabs:
+    - {fileID: 1707459566350716250, guid: 8f6ab95df27a5c74f89c331c7a5c5081, type: 3}
+    SiteCount: {x: 2, y: 3}
+    StructuresPerSite: {x: 1, y: 1}
+    SiteRadius: 7
+    StructureFootprint: 7
+    MinDistanceFromCenter: 28
+    MaxDistanceFromCenter: 92
+    MinDistanceBetweenSites: 28
+    MaxSlope: 12
+    SinkDepth: 0.2
+    FaceSiteCenter: 0
+  - Name: Homesteads
+    CenterPrefabs: []
+    Prefabs:
+    - {fileID: 3933155442335926751, guid: a1c2b91306b17eb40bbd30857c80f9bf, type: 3}
+    - {fileID: 7772049857239359080, guid: bf66fb784afbd62428fd24d75195631b, type: 3}
+    - {fileID: 3791015201732462553, guid: d0aa61b0c493d2e47b902ca2e6ffb4bf, type: 3}
+    SiteCount: {x: 2, y: 4}
+    StructuresPerSite: {x: 1, y: 1}
+    SiteRadius: 5
+    StructureFootprint: 4.8
+    MinDistanceFromCenter: 28
+    MaxDistanceFromCenter: 95
+    MinDistanceBetweenSites: 24
+    MaxSlope: 14
+    SinkDepth: 0.3
+    FaceSiteCenter: 0
+  Scatter:
+  - Name: Obstacles
+    Prefabs:
+    - {fileID: 6953446864118615841, guid: 262590ea7f4954a44b9dffce89467e18, type: 3}
+    - {fileID: 5236896293389462152, guid: cbe803759cf01f1479c36e038b4397a3, type: 3}
+    - {fileID: 4714458461073090057, guid: bd375b4aded486844948378d88d000eb, type: 3}
+    - {fileID: 3426233109997920674, guid: 19e64a84c65327a47972b7091c58098c, type: 3}
+    - {fileID: 6265329260790323480, guid: 650b4e74dca84024c82e21a4fc050047, type: 3}
+    Count: 45
+    MinDistanceFromCenter: 20
+    MaxDistanceFromCenter: 100
+    Spacing: 3.2
+    ScaleRange: {x: 0.9, y: 1.1}
+    MaxSlope: 22
+    AlignToSurface: 0
+    SinkDepth: 0.05
+    BlocksOtherObjects: 1
+  - Name: Boulders
+    Prefabs:
+    - {fileID: 6491427303811470659, guid: 7de053a5679cc1f48bcf9d043f89bac8, type: 3}
+    Count: 14
+    MinDistanceFromCenter: 22
+    MaxDistanceFromCenter: 100
+    Spacing: 4
+    ScaleRange: {x: 0.8, y: 1.35}
+    MaxSlope: 35
+    AlignToSurface: 0
+    SinkDepth: 0.3
+    BlocksOtherObjects: 1
+  - Name: Trees
+    Prefabs:
+    - {fileID: 5507520394359218718, guid: 2ff3aa34e5ca19a4c9e7b9f5d2464cf8, type: 3}
+    - {fileID: 3977824106933900436, guid: 2ba03434fc82ce24498d211a8d9d62e0, type: 3}
+    Count: 230
+    MinDistanceFromCenter: 20
+    MaxDistanceFromCenter: 100
+    Spacing: 2.6
+    ScaleRange: {x: 0.8, y: 1.35}
+    MaxSlope: 35
+    AlignToSurface: 0
+    SinkDepth: 0.1
+    BlocksOtherObjects: 1
+  - Name: Dead Trees
+    Prefabs:
+    - {fileID: 4433709852120257207, guid: a9c5151a48daf264c90ca80a43731b84, type: 3}
+    Count: 22
+    MinDistanceFromCenter: 20
+    MaxDistanceFromCenter: 100
+    Spacing: 2.5
+    ScaleRange: {x: 0.85, y: 1.25}
+    MaxSlope: 35
+    AlignToSurface: 0
+    SinkDepth: 0.1
+    BlocksOtherObjects: 1
+  - Name: Rocks
+    Prefabs:
+    - {fileID: 8422090476506658606, guid: 1721f3be2297dbe4cb469be8c096e49b, type: 3}
+    - {fileID: 3321365738434074052, guid: 310989557b31113458cc213b04a20456, type: 3}
+    - {fileID: 4458388257086802391, guid: c57f0a5d4b8d98b4faa892d6dff2314f, type: 3}
+    Count: 70
+    MinDistanceFromCenter: 17
+    MaxDistanceFromCenter: 100
+    Spacing: 1.6
+    ScaleRange: {x: 0.7, y: 1.6}
+    MaxSlope: 45
+    AlignToSurface: 1
+    SinkDepth: 0.15
+    BlocksOtherObjects: 1
+  - Name: Stumps
+    Prefabs:
+    - {fileID: 2091959961901363295, guid: 3926da014dfed004c941e60532a82d0e, type: 3}
+    Count: 30
+    MinDistanceFromCenter: 18
+    MaxDistanceFromCenter: 100
+    Spacing: 1.2
+    ScaleRange: {x: 0.8, y: 1.2}
+    MaxSlope: 30
+    AlignToSurface: 0
+    SinkDepth: 0.05
+    BlocksOtherObjects: 1
+  - Name: Bushes
+    Prefabs:
+    - {fileID: 3525568783946410596, guid: 76e884bfb3dfc104cbd7d1c165d5a61d, type: 3}
+    Count: 120
+    MinDistanceFromCenter: 17
+    MaxDistanceFromCenter: 100
+    Spacing: 0.8
+    ScaleRange: {x: 0.7, y: 1.3}
+    MaxSlope: 35
+    AlignToSurface: 0
+    SinkDepth: 0.1
+    BlocksOtherObjects: 0
+  - Name: Grass
+    Prefabs:
+    - {fileID: 8109975275436892534, guid: 76aedf140fc37e14a981157acb962c5f, type: 3}
+    Count: 380
+    MinDistanceFromCenter: 17
+    MaxDistanceFromCenter: 100
+    Spacing: 0
+    ScaleRange: {x: 0.8, y: 1.4}
+    MaxSlope: 40
+    AlignToSurface: 1
+    SinkDepth: 0.02
+    BlocksOtherObjects: 0
+  - Name: Flowers
+    Prefabs:
+    - {fileID: 2712184866031436809, guid: ed38e58c8200cde45877a1a16ed66b1b, type: 3}
+    Count: 110
+    MinDistanceFromCenter: 17
+    MaxDistanceFromCenter: 100
+    Spacing: 0
+    ScaleRange: {x: 0.8, y: 1.2}
+    MaxSlope: 30
+    AlignToSurface: 1
+    SinkDepth: 0.02
+    BlocksOtherObjects: 0
